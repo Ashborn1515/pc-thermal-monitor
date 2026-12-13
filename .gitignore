@@ -1,0 +1,18 @@
+# Compiled C binaries and object files
+*.exe
+*.o
+
+# Local runtime logs and database
+*.db
+*.csv
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local workspace and Google Drive sync folders
+.agents/
+.tmp.drivedownload/
+.tmp.driveupload/
